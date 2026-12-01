@@ -6,13 +6,13 @@
 <meta name="description" content="Oakridge Builds is an HCRA licensed builder serving the GTA: landscaping, site services (excavation, septic, water and sewer) and luxury custom builds. Get a free quote.">
 <title>Oakridge Builds Website</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&family=Oswald:wght@600&display=swap">
 <style>
 /* Layout: one page per service, hash-routed; sticky header, sticky phone call bar, three photo boxes on home */
 :root{
   --bg:#F6F4EF; --surface:#FFFFFF; --ink:#1C1F1D; --muted:#4A4F4B; --line:#E4E0D6;
   --accent:#86661C; --accent-ink:#FFFFFF; --dark:#1C1F1D; --dark-ink:#E9ECE8;
-  --land:#3E5A45; --site:#6B5A45; --lux:#3A3F46;
+  --gold:#B8913A; --land:#3E5A45; --site:#6B5A45; --lux:#3A3F46;
   --flag-bg:#FFF1C9; --flag-ink:#6A4B00; --ph:#E9E5DB; --ph-ink:#5E625E;
   --display:"Archivo", "Helvetica Neue", Arial, sans-serif;
   --body:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -44,8 +44,9 @@ p{margin:0}
 header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
 header.site .wrap{padding-block:14px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand span{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:.02em}
-.brand .lg-bg{fill:#3B3B3D}
+.brand{color:var(--ink)}
+.brand .logo{display:block;height:46px;width:auto}
+footer.site .flogo{display:block;height:54px;width:auto;margin-bottom:10px}
 nav.main{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;font-size:15px;font-weight:500}
 nav.main a{text-decoration:none;padding:8px 0}
 nav.main a[aria-current="page"]{color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
@@ -227,10 +228,7 @@ footer.site .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);p
 
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="#home" aria-label="Oakridge Builds home">
-      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="0" y="0" width="36" height="36" rx="5" class="lg-bg"></rect><circle cx="18" cy="18" r="10" fill="none" stroke="#C9A24A" stroke-width="3.4"></circle></svg>
-      <span>OAKRIDGE BUILDS</span>
-    </a>
+    <a class="brand" href="#home"><svg class="logo" viewBox="36 22 188 88" role="img" aria-label="Oakridge Builds"><text x="130" y="64" text-anchor="middle" font-family="Oswald, 'Arial Narrow', sans-serif" font-weight="600" font-size="40" letter-spacing="2" fill="currentColor">OAKRIDGE</text><rect x="40" y="76" width="180" height="5" fill="var(--gold)"></rect><text x="130" y="102" text-anchor="middle" font-family="Oswald, 'Arial Narrow', sans-serif" font-weight="600" font-size="14" letter-spacing="9" fill="currentColor">BUILDS</text></svg></a>
     <nav class="main" id="nav" aria-label="Main">
       <a class="navlink" href="#landscaping">Landscaping</a>
       <a class="navlink" href="#site-services">Site Services</a>
@@ -506,7 +504,7 @@ footer.site .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);p
 
 <footer class="site">
   <div class="wrap">
-    <div><h3>Oakridge Builds</h3><p>HCRA licensed builder serving the GTA and surrounding areas.</p></div>
+    <div><svg class="flogo" viewBox="36 22 188 88" role="img" aria-label="Oakridge Builds"><text x="130" y="64" text-anchor="middle" font-family="Oswald, 'Arial Narrow', sans-serif" font-weight="600" font-size="40" letter-spacing="2" fill="#F3EFE6">OAKRIDGE</text><rect x="40" y="76" width="180" height="5" fill="var(--gold)"></rect><text x="130" y="102" text-anchor="middle" font-family="Oswald, 'Arial Narrow', sans-serif" font-weight="600" font-size="14" letter-spacing="9" fill="#F3EFE6">BUILDS</text></svg><p>HCRA licensed builder serving the GTA and surrounding areas.</p></div>
     <div><h3>Services</h3><ul><li><a href="#landscaping">Landscaping</a></li><li><a href="#site-services">Site Services</a></li><li><a href="#luxury-builds">Luxury Builds</a></li></ul></div>
     <div><h3>Company</h3><ul><li><a href="#projects">Projects</a></li><li><a href="#about">About us</a></li><li><a href="#blog">Blog</a></li><li><a href="#quote">Free quote</a></li></ul></div>
     <div><h3>Contact</h3><ul><li><a href="tel:+16478922722">647.892.2722</a></li><li><a href="tel:+16478787774">647.878.7774</a></li><li><a href="mailto:info@oakridgebuilds.ca">info@oakridgebuilds.ca</a></li><li><a href="https://instagram.com/oakridgebuilds/">Instagram</a> · <a href="https://www.tiktok.com/@oakridgebuilds">TikTok</a></li></ul></div>
