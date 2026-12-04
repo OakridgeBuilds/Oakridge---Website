@@ -14,6 +14,7 @@ from datetime import date
 
 sys.path.insert(0, os.path.dirname(__file__))
 import content as C
+import stock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "src")
@@ -134,7 +135,7 @@ def layout(page, body):
     banner = ""
     if SHOW_BANNER:
         banner = ('<div class="preview" role="note"><div class="wrap"><strong>Website preview, draft.</strong>'
-                  '<span>Grey boxes are photo spots. Anything marked <span class="flag">CONFIRM</span> is a guess that needs your OK.</span></div></div>')
+                  '<span>Photos marked Stock are placeholders to swap for your own. Anything marked <span class="flag">CONFIRM</span> is a guess that needs your OK.</span></div></div>')
     band = "" if page.get("no_band") else (
         '<div class="band"><div class="wrap"><div><h2>Ready to start your project?</h2>'
         '<p style="margin-top:6px">Free consultations in Caledon and across the GTA. Call 647.892.2722 or 647.878.7774.</p></div>'
@@ -222,10 +223,10 @@ def main():
     pages = C.all_pages()
     for page in pages:
         body = page["body"] if "body" in page else open(os.path.join(SRC, "pages", page["src"])).read()
-        write(page, body)
+        write(page, stock.apply(body))
     # static extras
-    shutil.copytree(os.path.join(ROOT, "img") if not PREVIEW else os.path.join(ROOT, "img"),
-                    os.path.join(OUT, "img"), dirs_exist_ok=True) if PREVIEW else None
+    if PREVIEW:
+        shutil.copytree(os.path.join(ROOT, "img"), os.path.join(OUT, "img"), dirs_exist_ok=True)
     shutil.copy(os.path.join(SRC, "assets", "favicon.svg"), os.path.join(OUT, "favicon.svg"))
     if not PREVIEW:
         os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
