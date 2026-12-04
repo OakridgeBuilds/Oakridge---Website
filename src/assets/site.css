@@ -248,3 +248,9 @@ footer.site .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);p
 .facts dt{font-weight:600;color:var(--muted);font-size:14px}
 .facts dd{margin:0}
 .fill{color:var(--muted);font-style:italic}
+/* early-booking strip */
+.booking{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+.booking .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap}
+.booking p{margin:0;max-width:720px}
+.booking strong{color:var(--accent)}
+.booking-note{margin-top:14px;padding:12px 14px;border-left:3px solid var(--accent);background:var(--surface);border-radius:6px;font-size:15px}
