@@ -8,27 +8,28 @@ USE_STOCK = True
 
 # placeholder label -> (file, alt text)
 LABELS = {
-    "Your landscaping photo": ("backyard", "Backyard with lawn and deck"),
+    "Your landscaping photo": ("pergola-deck", "Backyard deck with a wood pergola"),
     "Your custom home photo": ("dusk-home", "Modern custom home at dusk"),
-    "finished backyard": ("backyard", "Finished backyard with lawn and deck"),
-    "excavator on site": ("excavator", "Excavator working on a site"),
+    "finished backyard": ("pergola-patio", "Stone patio under a pergola with an outdoor kitchen"),
+    "excavator on site": ("excavator-truck", "Excavator loading a dump truck on a site"),
     "finished custom home": ("villa", "Modern custom home"),
-    "interlock driveway or patio": ("driveway", "Home with a paved driveway"),
-    "deck project": ("carpenter", "Carpenter cutting deck boards"),
-    "finished deck": ("backyard", "Backyard deck and lawn"),
-    "pergola or cabana": ("garden", "Garden walkway and outdoor structure"),
-    "excavation": ("dozer", "Heavy equipment on a job site"),
-    "septic tank install": ("sitework", "Crew on an excavated site"),
-    "septic tank or bed install": ("sitework", "Crew on an excavated site"),
-    "water or sewer line trench": ("pipes", "Pipes and services being installed"),
+    "interlock driveway or patio": ("paver-patio", "Round interlock patio with a stone wall"),
+    "deck project": ("deck-dining", "Wood deck with a dining table and barbecue"),
+    "finished deck": ("deck-fence", "Backyard deck with railing and planters"),
+    "pergola or cabana": ("pergola-deck", "Wood pergola over a backyard deck"),
+    "excavation": ("excavator-dig", "Excavator digging on a site"),
+    "septic tank install": ("skid-steer", "Skid steer moving soil on a rural lot"),
+    "septic tank or bed install": ("skid-steer", "Skid steer moving soil on a rural lot"),
+    "water or sewer line trench": ("water-main", "Water main pipe and valves in a trench"),
     "custom home": ("modern-home", "Modern custom home"),
-    "home addition": ("brick-home", "Brick home with a large lawn"),
+    "home addition": ("roof-framing", "Wood framing for a home addition"),
     "garden suite": ("cottage", "Small home lit up at night"),
     "owner or crew on site": ("plans", "Builder reviewing plans"),
 }
-BEFORE = ["dozer", "carpenter", "sitework", "pipes", "excavator", "plans"]
-AFTER = ["driveway", "backyard", "lawn", "garden", "modern-home", "cottage"]
-POSTS = ["sitework", "driveway"]
+# gallery order: interlock, deck+pergola, septic, water/sewer, custom home, garden suite
+BEFORE = ["laying-pavers", "carpenter", "excavator-dig", "excavator-truck", "plans", "framing"]
+AFTER = ["paver-patio", "pergola-deck", "lawn", "water-main", "modern-home", "cottage"]
+POSTS = ["skid-steer", "paver-patio"]
 
 
 def img(key, alt, cls="ph-img"):
