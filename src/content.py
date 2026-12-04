@@ -82,7 +82,7 @@ SERVICES = [
             ("Why interlock fails, and how we prevent it", "<p>Most sunken or heaving interlock fails underneath, not on top. Freeze and thaw moves anything sitting on soft soil or a thin base. We excavate to the right depth for the load, lay and compact the gravel base in layers, and slope the surface so water runs away from your house.</p><p>Because we run our own excavation equipment, the digging is done by the same crew that lays the stone.</p>"),
             ("Driveway or patio?", "<p>Driveways carry vehicle weight and need a deeper base than a patio or walkway. We spec each job for what it will carry and talk you through paver options, colours and borders at the free consultation.</p>"),
         ],
-        checks=["Excavation and base work done in-house", "Proper grading and drainage", "Free on-site consultation", "Workmanship warranty <span class=\"flag\">CONFIRM: length</span>"],
+        checks=["Excavation and base work done in-house", "Proper grading and drainage", "Free on-site consultation", "2-year workmanship warranty"],
         faqs=[
             ("How long does an interlock driveway take?", "Most driveways take several working days, depending on size, base depth, weather and design. We give you a schedule with your quote."),
             ("Can you remove my old asphalt or concrete?", "Yes. We remove and haul away the old surface, then excavate for the new base."),
@@ -103,7 +103,7 @@ SERVICES = [
             ("Built from the footings up", "<p>A deck is only as good as what holds it up. We set footings below the frost line, frame to code and lay boards with proper spacing for drainage and movement.</p>"),
             ("Permits", "<p>In most GTA municipalities, including Caledon, a deck more than 60 cm (about 24 in) above the ground needs a building permit. We prepare the drawings and handle the application.</p>"),
         ],
-        checks=["Footings below the frost line", "Permit drawings and applications handled", "Free on-site consultation", "Workmanship warranty <span class=\"flag\">CONFIRM: length</span>"],
+        checks=["Footings below the frost line", "Permit drawings and applications handled", "Free on-site consultation", "2-year workmanship warranty"],
         faqs=[
             ("Composite or wood?", "Composite and PVC cost more up front but need almost no upkeep. Cedar and pressure-treated cost less but need sealing or staining every few years. We'll walk you through both."),
             ("Can you add a pergola or privacy wall?", "Yes. We often build a pergola, privacy screen or lighting into the same project."),

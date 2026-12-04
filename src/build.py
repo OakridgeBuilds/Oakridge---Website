@@ -48,6 +48,8 @@ def business_schema():
         "description": C.BUSINESS_DESCRIPTION,
         "areaServed": [{"@type": "City", "name": t} for t in C.AREAS_SERVED],
         "address": {"@type": "PostalAddress", "addressRegion": "ON", "addressCountry": "CA"},
+        "foundingDate": "2019",
+        "openingHours": "Mo-Sa 07:00-18:00",
         "sameAs": ["https://instagram.com/oakridgebuilds/", "https://www.tiktok.com/@oakridgebuilds"],
         "knowsAbout": ["Landscaping", "Interlocking", "Deck building", "Pergolas", "Excavation",
                        "Septic system installation", "Water service lines", "Sewer lines", "Custom homes"],
