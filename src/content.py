@@ -9,8 +9,8 @@ SHOW_DRAFT_BANNER = True  # set to False before launch
 BUSINESS_DESCRIPTION = ("HCRA licensed builder in Caledon, Ontario offering landscaping (interlocking, decks, pergolas), "
                         "site services (excavation, septic systems, water and sewer lines) and custom luxury builds.")
 
-# Towns listed in Google's business markup. CONFIRM with Balraj.
-AREAS_SERVED = ["Caledon", "Bolton", "Brampton", "King", "Orangeville", "Mono", "Vaughan"]
+# Towns listed in Google's business markup. Confirmed by Balraj 2026-12-03.
+AREAS_SERVED = ["Caledon", "Bolton", "Palgrave", "Brampton", "King", "Orangeville", "Mono", "Vaughan", "Georgetown", "Mississauga", "Richmond Hill"]
 
 FOOTER_SERVICES = [
     ("/landscaping/", "Landscaping"), ("/landscaping/interlocking/", "Interlocking"),
@@ -20,7 +20,7 @@ FOOTER_SERVICES = [
     ("/site-services/water-and-sewer-lines/", "Water and sewer lines"),
     ("/luxury-builds/", "Luxury Builds"),
 ]
-FOOTER_AREAS = [("/service-areas/caledon/", "Caledon"), ("/service-areas/", "All service areas"), ("/cost-guides/", "Cost guides")]
+FOOTER_AREAS = [("/service-areas/caledon/", "Caledon"), ("/service-areas/bolton/", "Bolton"), ("/service-areas/brampton/", "Brampton"), ("/service-areas/king/", "King"), ("/service-areas/georgetown/", "Georgetown"), ("/service-areas/", "All service areas"), ("/cost-guides/", "Cost guides")]
 
 CHECK = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" '
          'aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>')
@@ -257,7 +257,7 @@ def town_page(t):
         <h2 class="h2">Communities we serve in {t["name"]}</h2>
         <ul class="areas">{comm}</ul>
         <h2 class="h2" style="margin-top:32px">Services in {t["name"]}</h2>
-        {related_html([("/landscaping/interlocking/", "Interlocking", "Driveways, patios, walkways"), ("/landscaping/decks/", "Decks", "Composite, PVC and cedar"), ("/site-services/excavation/", "Excavation", "Grading and site prep"), ("/site-services/septic-systems/", "Septic systems", "Installs and replacements")])}
+        {related_html(t.get("related") or [("/landscaping/interlocking/", "Interlocking", "Driveways, patios, walkways"), ("/landscaping/decks/", "Decks", "Composite, PVC and cedar"), ("/site-services/excavation/", "Excavation", "Grading and site prep"), ("/site-services/septic-systems/", "Septic systems", "Installs and replacements")])}
       </div>
     </div>
   </section>
@@ -271,7 +271,10 @@ def town_page(t):
 
 
 def areas_hub():
-    towns = "".join('<li><a href="/service-areas/caledon/">Caledon</a></li>' if a == "Caledon" else "<li>%s</li>" % a for a in AREAS_SERVED)
+    import towns as T
+    slugs = {"Caledon": "caledon"}
+    slugs.update({t["name"]: t["slug"] for t in T.TOWNS})
+    towns = "".join('<li><a href="/service-areas/%s/">%s</a></li>' % (slugs[a], a) if a in slugs else "<li>%s</li>" % a for a in AREAS_SERVED)
     body = f'''
   <div class="hero"><div class="wrap">
     <p class="eyebrow">Service areas</p>
@@ -280,11 +283,11 @@ def areas_hub():
   </div></div>
   <section style="padding-top:16px"><div class="wrap">
     <ul class="areas" style="justify-content:center">{towns}</ul>
-    <p class="note" style="margin-top:14px;text-align:center"><span class="flag">CONFIRM</span> Town list to be confirmed. More town pages will be added for the areas you want to grow in.</p>
+    <p class="note" style="margin-top:14px;text-align:center">Not on the list? We often travel further for larger site services and custom build projects.</p>
   </div></section>
 '''
     return dict(path="/service-areas/", title="Service Areas: Caledon, Bolton, Brampton and the GTA | Oakridge Builds",
-                desc="Oakridge Builds provides landscaping, excavation, septic and custom builds in Caledon, Bolton, Brampton, King, Orangeville and across the GTA.",
+                desc="Oakridge Builds provides landscaping, excavation, septic and custom builds in Caledon, Bolton, Brampton, King, Orangeville, Georgetown, Mississauga, Vaughan and Richmond Hill.",
                 body=body, crumbs=[("/", "Home"), ("/service-areas/", "Service Areas")])
 
 
@@ -333,9 +336,6 @@ def all_pages():
              title="Custom Homes, Additions and Garden Suites | Oakridge Builds",
              desc="Custom homes, additions and garden suites in Caledon and the GTA from an HCRA licensed builder that does its own site work.",
              service="Custom home building", crumbs=[("/", "Home"), ("/luxury-builds/", "Luxury Builds")]),
-        dict(path="/projects/", src="projects.html", title="Projects | Oakridge Builds",
-             desc="Recent landscaping, site services and custom build projects by Oakridge Builds in Caledon and the GTA.",
-             crumbs=[("/", "Home"), ("/projects/", "Projects")]),
         dict(path="/about/", src="about.html", title="About Oakridge Builds | Caledon Builder",
              desc="Oakridge Builds is an HCRA licensed builder in Caledon. One crew for excavation, servicing, landscaping and building.",
              crumbs=[("/", "Home"), ("/about/", "About")]),
@@ -349,9 +349,11 @@ def all_pages():
     ]
     pages += [service_page(s) for s in SERVICES]
     pages.append(areas_hub())
-    pages += [town_page(t) for t in TOWNS]
+    import towns as T
+    pages += [town_page(t) for t in TOWNS + T.as_content()]
     pages.append(blog_index())
     pages += [blog_post(b) for b in BLOG]
-    import costs
+    import costs, projects
     pages += costs.pages()
+    pages += projects.pages()
     return pages

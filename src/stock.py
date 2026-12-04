@@ -59,6 +59,8 @@ def apply(html):
         return '<div class="%s stock">%s<span class="stock-tag">Stock photo</span></div>' % (m.group(1), img(hit[0], hit[1]))
     html = re.sub(r'<div class="(ph[^"]*)"(?: style="[^"]*")?>\[ (Photo: [^\]]+) \]</div>', card, html)
     # gallery before/after and blog cards
+    # project pages name their own photo: [ Before photo: key ]
+    html = re.sub(r'<div class="ph">\[ (Before|After) photo: ([a-z-]+) \]</div>', lambda m: '<div class="ph stock">%s<span class="stock-tag">%s</span></div>' % (img(m.group(2), "Job site before" if m.group(1) == "Before" else "Finished project"), m.group(1)), html)
     b, a, p = itertools.cycle(BEFORE), itertools.cycle(AFTER), itertools.cycle(POSTS)
     html = re.sub(r'<div class="ph">\[ Before \]</div>', lambda m: '<div class="ph stock">%s<span class="stock-tag">Before</span></div>' % img(next(b), "Job site before"), html)
     html = re.sub(r'<div class="ph">\[ After \]</div>', lambda m: '<div class="ph stock">%s<span class="stock-tag">After</span></div>' % img(next(a), "Finished project"), html)
