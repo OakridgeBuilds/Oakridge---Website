@@ -232,3 +232,9 @@ footer.site .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);p
 .svc-hero .wrap{position:static}
 .svc-hero .wrap>*:not(.hero-bg):not(.stock-tag){position:relative;z-index:2}
 .svc-hero .stock-tag{z-index:3}
+/* cost guides */
+.cost-table{width:100%;border-collapse:collapse;margin:8px 0 10px;font-size:15px}
+.cost-table th,.cost-table td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.cost-table th{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.cost-table td:last-child{white-space:nowrap}
+@media (max-width:520px){.cost-table td:last-child{white-space:normal}}

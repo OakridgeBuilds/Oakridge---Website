@@ -20,7 +20,7 @@ FOOTER_SERVICES = [
     ("/site-services/water-and-sewer-lines/", "Water and sewer lines"),
     ("/luxury-builds/", "Luxury Builds"),
 ]
-FOOTER_AREAS = [("/service-areas/caledon/", "Caledon"), ("/service-areas/", "All service areas")]
+FOOTER_AREAS = [("/service-areas/caledon/", "Caledon"), ("/service-areas/", "All service areas"), ("/cost-guides/", "Cost guides")]
 
 CHECK = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" '
          'aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>')
@@ -88,7 +88,7 @@ SERVICES = [
             ("Can you remove my old asphalt or concrete?", "Yes. We remove and haul away the old surface, then excavate for the new base."),
             ("When should I book for spring?", "Winter is the best time to book. Spring and summer fill up fast, and early bookings get the earliest start dates."),
         ],
-        related=[("/landscaping/decks/", "Decks", "Composite, PVC, cedar and pressure-treated"), ("/landscaping/pergolas/", "Pergolas", "Shade and outdoor living"), ("/site-services/excavation/", "Excavation", "Grading and site prep")],
+        related=[("/cost-guides/interlock-cost-caledon/", "Interlock cost guide", "Typical prices per square foot"), ("/landscaping/decks/", "Decks", "Composite, PVC, cedar and pressure-treated"), ("/landscaping/pergolas/", "Pergolas", "Shade and outdoor living"), ("/site-services/excavation/", "Excavation", "Grading and site prep")],
     ),
     dict(
         path="/landscaping/decks/", parent=("/landscaping/", "Landscaping"), name="Decks",
@@ -108,7 +108,7 @@ SERVICES = [
             ("Composite or wood?", "Composite and PVC cost more up front but need almost no upkeep. Cedar and pressure-treated cost less but need sealing or staining every few years. We'll walk you through both."),
             ("Can you add a pergola or privacy wall?", "Yes. We often build a pergola, privacy screen or lighting into the same project."),
         ],
-        related=[("/landscaping/pergolas/", "Pergolas", "Shade over your new deck"), ("/landscaping/interlocking/", "Interlocking", "Patios and walkways"), ("/landscaping/", "All landscaping", "Everything we build outdoors")],
+        related=[("/cost-guides/deck-cost-caledon/", "Deck cost guide", "Wood vs composite prices"), ("/landscaping/pergolas/", "Pergolas", "Shade over your new deck"), ("/landscaping/interlocking/", "Interlocking", "Patios and walkways"), ("/landscaping/", "All landscaping", "Everything we build outdoors")],
     ),
     dict(
         path="/landscaping/pergolas/", parent=("/landscaping/", "Landscaping"), name="Pergolas",
@@ -126,7 +126,7 @@ SERVICES = [
         faqs=[
             ("Do I need a permit for a pergola?", "It depends on size, height and whether it has a solid roof. We check with your municipality and handle any permit needed."),
         ],
-        related=[("/landscaping/decks/", "Decks", "Composite, PVC and cedar"), ("/landscaping/interlocking/", "Interlocking", "Patios under your pergola"), ("/landscaping/", "All landscaping", "Everything we build outdoors")],
+        related=[("/cost-guides/pergola-cost-caledon/", "Pergola cost guide", "Wood, aluminum and cabanas"), ("/landscaping/decks/", "Decks", "Composite, PVC and cedar"), ("/landscaping/interlocking/", "Interlocking", "Patios under your pergola"), ("/landscaping/", "All landscaping", "Everything we build outdoors")],
     ),
     dict(
         path="/site-services/excavation/", parent=("/site-services/", "Site Services"), name="Excavation",
@@ -146,7 +146,7 @@ SERVICES = [
             ("Do you work on rural and estate lots?", "Yes. Much of our site work is on larger rural properties around Caledon."),
             ("Can you haul away the soil?", "Yes. We can remove excess soil or keep it on site for grading, depending on your plans."),
         ],
-        related=[("/site-services/septic-systems/", "Septic systems", "Installs and replacements"), ("/site-services/water-and-sewer-lines/", "Water and sewer lines", "Service connections"), ("/landscaping/interlocking/", "Interlocking", "Driveways and patios")],
+        related=[("/cost-guides/excavation-cost-caledon/", "Excavation cost guide", "Typical job prices"), ("/site-services/septic-systems/", "Septic systems", "Installs and replacements"), ("/site-services/water-and-sewer-lines/", "Water and sewer lines", "Service connections"), ("/landscaping/interlocking/", "Interlocking", "Driveways and patios")],
     ),
     dict(
         path="/site-services/septic-systems/", parent=("/site-services/", "Site Services"), name="Septic systems",
@@ -167,7 +167,7 @@ SERVICES = [
             ("How long does a septic install take?", "The install itself usually takes days, not weeks. Design and permit approval take longer, so it pays to start early."),
             ("Do you install systems for new builds?", "Yes. We handle septic for new custom homes, additions and garden suites."),
         ],
-        related=[("/site-services/excavation/", "Excavation", "Site prep and grading"), ("/site-services/water-and-sewer-lines/", "Water and sewer lines", "Service connections"), ("/blog/signs-your-septic-system-needs-attention/", "Blog: 5 septic warning signs", "What to watch for")],
+        related=[("/cost-guides/septic-system-cost-ontario/", "Septic cost guide", "Conventional, raised and tertiary"), ("/site-services/excavation/", "Excavation", "Site prep and grading"), ("/site-services/water-and-sewer-lines/", "Water and sewer lines", "Service connections"), ("/blog/signs-your-septic-system-needs-attention/", "Blog: 5 septic warning signs", "What to watch for")],
     ),
     dict(
         path="/site-services/water-and-sewer-lines/", parent=("/site-services/", "Site Services"), name="Water and sewer lines",
@@ -186,7 +186,7 @@ SERVICES = [
             ("Can you connect my home to city water and sewer?", "Yes. We dig, lay and connect the service lines, then restore the area once inspections pass."),
             ("Do you replace old or collapsed sewer lines?", "Yes. We replace damaged laterals and can upgrade old pipe while the trench is open."),
         ],
-        related=[("/site-services/excavation/", "Excavation", "Trenching and site prep"), ("/site-services/septic-systems/", "Septic systems", "For rural properties"), ("/luxury-builds/", "Luxury Builds", "Custom homes and garden suites")],
+        related=[("/cost-guides/water-sewer-line-cost-ontario/", "Water and sewer cost guide", "Typical replacement prices"), ("/site-services/excavation/", "Excavation", "Trenching and site prep"), ("/site-services/septic-systems/", "Septic systems", "For rural properties"), ("/luxury-builds/", "Luxury Builds", "Custom homes and garden suites")],
     ),
 ]
 
@@ -352,4 +352,6 @@ def all_pages():
     pages += [town_page(t) for t in TOWNS]
     pages.append(blog_index())
     pages += [blog_post(b) for b in BLOG]
+    import costs
+    pages += costs.pages()
     return pages
