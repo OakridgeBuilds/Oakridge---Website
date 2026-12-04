@@ -1,0 +1,12 @@
+# Old Wix pages -> new pages (permanent, keeps Google rankings)
+/services            /landscaping/      301
+/oakridge-siteworks  /site-services/    301
+/siteworks           /site-services/    301
+/garden-suites       /luxury-builds/    301
+/about-us            /about/            301
+/portfolio           /projects/         301
+/contact-us          /contact/          301
+/free-consultation   /contact/          301
+/blog                /blog/             301
+/src/*  /404.html  404
+/preview-build/*  /404.html  404

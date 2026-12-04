@@ -1,0 +1,35 @@
+  <section>
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Free quote</p>
+        <h1 class="h1" style="margin-top:8px">Tell us about your project.</h1>
+        <p class="lead" style="margin-top:12px">Send a few details and we'll get back to you within one business day <span class="flag">CONFIRM</span> to book a free site visit.</p>
+        <div class="contact-lines">
+          <div><a href="tel:+16478922722">647.892.2722</a><button class="copy" type="button" data-copy="647.892.2722">Copy</button></div>
+          <div><a href="tel:+16478787774">647.878.7774</a><button class="copy" type="button" data-copy="647.878.7774">Copy</button></div>
+          <div><a href="mailto:info@oakridgebuilds.ca" style="font-size:18px">info@oakridgebuilds.ca</a><button class="copy" type="button" data-copy="info@oakridgebuilds.ca">Copy</button></div>
+          <p class="note">Hours: <span class="flag">CONFIRM: e.g. Mon to Sat, 7 am to 6 pm</span></p>
+          <p class="note">Follow us: <a href="https://instagram.com/oakridgebuilds/" style="font:inherit;text-decoration:underline">Instagram</a> · <a href="https://www.tiktok.com/@oakridgebuilds" style="font:inherit;text-decoration:underline">TikTok</a></p>
+        </div>
+      </div>
+      <form class="form" id="quoteForm" name="quote" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="quote">
+        <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <div class="row2">
+          <div><label for="q-name">Name</label><input id="q-name" name="name" autocomplete="name" required></div>
+          <div><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" required></div>
+        </div>
+        <div class="row2">
+          <div><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+          <div><label for="q-town">Town or city</label><input id="q-town" name="town" autocomplete="address-level2"></div>
+        </div>
+        <div><label for="q-service">Service</label>
+          <select id="q-service" name="service">
+            <option>Landscaping</option><option>Site Services</option><option>Luxury Builds</option><option>Not sure yet</option>
+          </select></div>
+        <div><label for="q-details">Project details</label><textarea id="q-details" name="details" placeholder="What would you like built? Rough size, timing and budget all help."></textarea></div>
+        <button class="btn btn-primary" type="submit">Request my free quote</button>
+        <p class="note" id="formMsg" role="status">We only use your details to contact you about your project.</p>
+      </form>
+    </div>
+  </section>
