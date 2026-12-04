@@ -51,7 +51,7 @@ TOWNS = [
          communities=["Castlemore", "Springdale", "Mount Pleasant", "Heart Lake", "Bram East", "Credit Valley", "Downtown Brampton", "Sandringham-Wellington"],
          sections=[
              ("Interlock driveways", "<p>A wider %s is one of the most common upgrades we do in Brampton. We check the city's driveway width rules for your lot before we start.</p>" % a("interlock", "interlock driveway")),
-             ("Garden suites and additions", "<p>Brampton allows garden suites on many residential lots. We handle the full job, including %s, servicing and the build itself. See %s.</p>" % (a("excavation", "excavation"), a("luxury", "garden suites and additions"))),
+             ("Garden suites and additions", "<p>Brampton allows garden suites on many residential lots. The city's 2026 design guidelines list a maximum of <strong>100 m² (about 1,076 sq ft)</strong> on a lot with a detached house, and 50 m² (538 sq ft) on other lots, with height capped at 6 m or the height of your house. <span class=\"flag\">CONFIRM</span> We check the current zoning for your lot before design starts, then handle the full job, including %s, servicing and the build itself. See %s.</p>" % (a("excavation", "excavation"), a("luxury", "garden suites and additions"))),
              ("Water and sewer upgrades", "<p>Adding a suite or a bathroom can mean a bigger %s. We dig, connect and restore the yard.</p>" % a("water", "water or sewer line")),
          ]),
     dict(slug="king", name="King", related=RURAL,
@@ -64,6 +64,7 @@ TOWNS = [
              ("Septic systems", "<p>Much of King is on private septic, and parts of the township sit on the Oak Ridges Moraine, where rules are stricter. We design and install %s that meet them.</p>" % a("septic", "septic systems")),
              ("Excavation for estate lots", "<p>Long driveways, grading, pools and new builds all need %s done right. We bring our own equipment.</p>" % a("excavation", "proper excavation")),
              ("Landscaping", "<p>We build %s and %s sized for larger King properties.</p>" % (a("interlock", "interlock driveways and patios"), a("decks", "decks"))),
+             ("Garden suites", "<p>On King's rural lots, a detached additional unit can be up to <strong>85 m² (about 915 sq ft)</strong> or half the size of the main house, whichever is smaller. Height is generally capped at 4.5 m, or 7 m in Rural Residential zones. We'll check what your lot allows. See %s.</p>" % a("luxury", "garden suites")),
          ]),
     dict(slug="orangeville", name="Orangeville", related=RURAL,
          title="Landscaping, Excavation and Septic in Orangeville, ON | Oakridge Builds",
@@ -95,7 +96,7 @@ TOWNS = [
          sections=[
              ("Driveways and backyards", "<p>We build %s, %s and %s with a base that holds up for years.</p>" % (a("interlock", "interlock driveways"), a("decks", "decks"), a("pergolas", "pergolas"))),
              ("Water and sewer lines", "<p>We replace %s and restore the yard or driveway after.</p>" % a("water", "aging water services and sewer laterals")),
-             ("Garden suites and additions", "<p>Vaughan allows additional units on many lots. We do the %s, servicing and build. See %s.</p>" % (a("excavation", "excavation"), a("luxury", "luxury builds"))),
+             ("Garden suites and additions", "<p>Vaughan allows a garden suite in a detached building on many residential lots. Under the 2025 zoning update, the suite can't be bigger than the main house, total lot coverage can go up to 45%%, and the building must sit at least 4 m from the house. We do the %s, servicing and build. See %s.</p>" % (a("excavation", "excavation"), a("luxury", "luxury builds"))),
          ]),
     dict(slug="georgetown", name="Georgetown", related=[L["interlock"], L["decks"], L["septic"], L["excavation"]],
          title="Interlock, Decks and Site Services in Georgetown, ON | Oakridge Builds",
@@ -116,7 +117,7 @@ TOWNS = [
          sections=[
              ("Interlock driveways and patios", "<p>We replace tired asphalt and concrete with %s. We also check the city's driveway width rules for your lot.</p>" % a("interlock", "interlock")),
              ("Water and sewer lines", "<p>Many older Mississauga homes still have aging water services or clay sewer laterals. We %s and restore what we dig up.</p>" % a("water", "replace them")),
-             ("Garden suites", "<p>Mississauga allows garden suites on many lots. We handle the %s, servicing and build. See %s.</p>" % (a("excavation", "site work"), a("luxury", "garden suites"))),
+             ("Garden suites", "<p>Mississauga allows one garden suite per lot, one or two storeys depending on your lot size. The city's free pre-approved plans include a 430 sq ft studio and a 600 sq ft one-bedroom, which can speed up your permit. We handle the %s, servicing and build. See %s.</p>" % (a("excavation", "site work"), a("luxury", "garden suites"))),
          ]),
     dict(slug="richmond-hill", name="Richmond Hill", related=URBAN,
          title="Interlock, Decks and Landscaping in Richmond Hill | Oakridge Builds",
