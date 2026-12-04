@@ -161,9 +161,26 @@ footer.site .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);p
 
 /* mobile call bar */
 .callbar{display:none}
+/* floating booking bar, every page */
+.bookbar{position:fixed;left:0;right:0;bottom:0;z-index:25;display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;background:#1E1E1C;color:#F4F1EA;border-top:3px solid var(--gold);box-shadow:0 -6px 24px rgba(0,0,0,.25);padding:12px max(20px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px))}
+.bookbar p{margin:0;display:flex;align-items:center;gap:10px;font-size:16px;line-height:1.3}
+.bookbar strong{color:#E2BE62;font-family:var(--display);font-size:18px;letter-spacing:.01em}
+.bookbar .sub{color:#C9C6BE;font-size:14px}
+.bookbar .dot{flex:none;width:10px;height:10px;border-radius:50%;background:#E2BE62;box-shadow:0 0 0 0 rgba(226,190,98,.7);animation:bbpulse 2s infinite}
+@keyframes bbpulse{70%{box-shadow:0 0 0 10px rgba(226,190,98,0)}100%{box-shadow:0 0 0 0 rgba(226,190,98,0)}}
+@media (prefers-reduced-motion:reduce){.bookbar .dot{animation:none}}
+.bb-actions{display:flex;gap:8px}
+.bb-actions .btn{padding:10px 18px;white-space:nowrap}
+.bb-call{background:transparent;color:#F4F1EA;border:1px solid rgba(244,241,234,.45)}
+body{padding-bottom:80px}
 @media (max-width:700px){
-  .callbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--surface);border-top:1px solid var(--line);padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
-  body{padding-bottom:76px}
+  .callbar{display:none;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--surface);border-top:1px solid var(--line);padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
+  body{padding-bottom:124px}
+  .bookbar{padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}
+  .bookbar p{width:100%;justify-content:center}
+  .bookbar strong{font-size:16px}
+  .bookbar .sub{display:none}
+  .bb-actions{width:100%;display:grid;grid-template-columns:1fr 1.4fr}
   .hdr-call{display:none}
   section{padding-block:40px}
 }
