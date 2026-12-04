@@ -193,7 +193,7 @@ def layout(page, body):
     <div><h3>Service areas</h3><ul>{area_links}</ul></div>
     <div><h3>Company</h3><ul><li><a href="/projects/">Projects</a></li><li><a href="/about/">About us</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Free quote</a></li></ul></div>
     <div><h3>Contact</h3><ul><li><a href="tel:+16478922722">647.892.2722</a></li><li><a href="tel:+16478787774">647.878.7774</a></li><li><a href="mailto:info@oakridgebuilds.ca">info@oakridgebuilds.ca</a></li><li><a href="https://instagram.com/oakridgebuilds/">Instagram</a> · <a href="https://www.tiktok.com/@oakridgebuilds">TikTok</a></li></ul></div>
-    <p class="legal">© {date.today().year} Oakridge Builds. All rights reserved.</p>
+    <p class="legal">© {date.today().year} Oakridge Builds. All rights reserved. · <a href="/privacy/">Privacy policy</a></p>
   </div>
 </footer>
 <div class="callbar" aria-label="Quick contact">
