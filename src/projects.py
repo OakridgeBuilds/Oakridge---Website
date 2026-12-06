@@ -8,17 +8,17 @@ P = lambda t: '<span class="fill">[ %s ]</span>' % t
 
 PROJECTS = [
     dict(slug="interlock-driveway", cat="land", cat_name="Landscaping", title="Interlock driveway", town="[ Town ]",
-         service=("/landscaping/interlocking/", "Interlocking"), before="laying-pavers", after="paver-patio", draft=True),
+         service=("/landscaping/interlocking/", "Interlocking"), before="w:bolton-paver-install", after="w:caledon-east-patio-slabs", draft=True),
     dict(slug="composite-deck-and-pergola", cat="land", cat_name="Landscaping", title="Composite deck and pergola", town="[ Town ]",
-         service=("/landscaping/decks/", "Decks"), before="carpenter", after="pergola-deck", draft=True),
+         service=("/landscaping/decks/", "Decks"), before="w:kleinburg-pergola-build-drone", after="w:kleinburg-covered-patio-pool-night-2", draft=True),
     dict(slug="septic-system-replacement", cat="site", cat_name="Site Services", title="Septic system replacement", town="[ Town ]",
          service=("/site-services/septic-systems/", "Septic systems"), before="excavator-dig", after="lawn", draft=True),
     dict(slug="water-and-sewer-connection", cat="site", cat_name="Site Services", title="Water and sewer connection", town="[ Town ]",
-         service=("/site-services/water-and-sewer-lines/", "Water and sewer lines"), before="excavator-truck", after="water-main", draft=True),
+         service=("/site-services/water-and-sewer-lines/", "Water and sewer lines"), before="w:brampton-excavation", after="w:brampton-excavation-night", draft=True),
     dict(slug="custom-home", cat="lux", cat_name="Luxury Builds", title="Custom home", town="[ Town ]",
          service=("/luxury-builds/", "Luxury Builds"), before="plans", after="modern-home", draft=True),
     dict(slug="garden-suite", cat="lux", cat_name="Luxury Builds", title="Garden suite", town="[ Town ]",
-         service=("/luxury-builds/", "Luxury Builds"), before="framing", after="cottage", draft=True),
+         service=("/luxury-builds/", "Luxury Builds"), before="w:caledon-east-addition-framing", after="w:caledon-east-base-prep", draft=True),
 ]
 
 
