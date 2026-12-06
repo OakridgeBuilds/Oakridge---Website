@@ -12,7 +12,7 @@ PROJECTS = [
     dict(slug="composite-deck-and-pergola", cat="land", cat_name="Landscaping", title="Composite deck and pergola", town="[ Town ]",
          service=("/landscaping/decks/", "Decks"), before="w:kleinburg-pergola-build-drone", after="w:kleinburg-covered-patio-pool-night-2", draft=True),
     dict(slug="septic-system-replacement", cat="site", cat_name="Site Services", title="Septic system replacement", town="[ Town ]",
-         service=("/site-services/septic-systems/", "Septic systems"), before="excavator-dig", after="lawn", draft=True),
+         service=("/site-services/septic-systems/", "Septic systems"), before="w:septic-leaching-bed-aerial", after="w:septic-leaching-bed-pipes", draft=True),
     dict(slug="water-and-sewer-connection", cat="site", cat_name="Site Services", title="Water and sewer connection", town="[ Town ]",
          service=("/site-services/water-and-sewer-lines/", "Water and sewer lines"), before="w:brampton-excavation", after="w:brampton-excavation-night", draft=True),
     dict(slug="custom-home", cat="lux", cat_name="Luxury Builds", title="Custom home", town="[ Town ]",
