@@ -207,7 +207,7 @@ TOWNS = [
 
 BLOG = [
     dict(
-        slug="signs-your-septic-system-needs-attention", date="2026-12-03",
+        slug="signs-your-septic-system-needs-attention", date="2026-12-03", photo="w:septic-leaching-bed-pipes",
         title="5 Signs Your Septic System Needs Attention | Oakridge Builds",
         desc="Slow drains, soggy ground, smells and backups: the warning signs of a failing septic system and what to do about them, from a Caledon septic installer.",
         h1="5 signs your septic system needs attention", tag="Site Services",
@@ -220,7 +220,7 @@ BLOG = [
 <h2>What to do next</h2><p>Start by having the tank pumped and inspected. If the bed is failing, it may need repair or replacement. We handle <a href="/site-services/septic-systems/">septic installations and replacements</a> across Caledon, from design and permits to final inspection.</p>""",
     ),
     dict(
-        slug="interlock-driveway-that-lasts", date="2026-12-03",
+        slug="interlock-driveway-that-lasts", date="2026-12-03", photo="w:caledon-east-patio-slabs",
         title="How to Get an Interlock Driveway That Lasts in Ontario | Oakridge Builds",
         desc="Why interlock driveways sink and heave, and what a proper base, compaction and drainage look like. Advice from a Caledon landscaping crew.",
         h1="How to get an interlock driveway that lasts in Ontario", tag="Landscaping",
@@ -231,6 +231,9 @@ BLOG = [
 <h2>Book early</h2><p>Spring fills up fast. Booking a consultation over the winter gets you an early start date. See our <a href="/landscaping/interlocking/">interlocking services in Caledon</a>.</p>""",
     ),
 ]
+
+from blog_more import MORE_POSTS
+BLOG = sorted(BLOG + MORE_POSTS, key=lambda b: b["date"], reverse=True)
 
 
 def service_page(s):
@@ -287,7 +290,7 @@ def areas_hub():
 
 
 def blog_index():
-    cards = "".join(f'''<article class="offer-card"><div class="ph">[ Post photo ]</div><div class="body"><small class="eyebrow" style="font-size:12px">{b["tag"]}</small><h3><a href="/blog/{b["slug"]}/">{b["h1"]}</a></h3><a class="more" href="/blog/{b["slug"]}/">Read more →</a></div></article>''' for b in BLOG)
+    cards = "".join(f'''<article class="offer-card"><div class="ph">[ Post photo: {b.get("photo", "")} ]</div><div class="body"><small class="eyebrow" style="font-size:12px">{b["tag"]}</small><h3><a href="/blog/{b["slug"]}/">{b["h1"]}</a></h3><a class="more" href="/blog/{b["slug"]}/">Read more →</a></div></article>''' for b in BLOG)
     body = f'''
   <section><div class="wrap">
     <p class="eyebrow">Blog</p>

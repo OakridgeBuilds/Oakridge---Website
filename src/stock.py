@@ -71,5 +71,6 @@ def apply(html):
     b, a, p = itertools.cycle(BEFORE), itertools.cycle(AFTER), itertools.cycle(POSTS)
     html = re.sub(r'<div class="ph">\[ Before \]</div>', lambda m: '<div class="ph stock">%s<span class="stock-tag">Before</span></div>' % img(next(b), "Job site before"), html)
     html = re.sub(r'<div class="ph">\[ After \]</div>', lambda m: '<div class="ph stock">%s<span class="stock-tag">After</span></div>' % img(next(a), "Finished project"), html)
-    html = re.sub(r'<div class="ph">\[ Post photo \]</div>', lambda m: '<div class="ph stock">%s</div>' % img(next(p), "Blog post photo"), html)
+    html = re.sub(r'<div class="ph">\[ Post photo: (w:[a-z0-9-]+) \]</div>', lambda m: '<div class="ph stock">%s</div>' % img(m.group(1), "Oakridge Builds job photo"), html)
+    html = re.sub(r'<div class="ph">\[ Post photo: \]</div>', lambda m: '<div class="ph stock">%s</div>' % img(next(p), "Blog post photo"), html)
     return html
