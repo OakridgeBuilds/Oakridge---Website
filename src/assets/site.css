@@ -172,11 +172,13 @@ footer.site .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);p
 .bb-actions{display:flex;gap:8px}
 .bb-actions .btn{padding:10px 18px;white-space:nowrap}
 .bb-call{background:transparent;color:#F4F1EA;border:1px solid rgba(244,241,234,.45)}
-body{padding-bottom:80px}
+body{padding-bottom:128px}
+/* free Netlify plan adds a 'Powered by Netlify' badge in the bottom-right corner: leave room under the bar's buttons */
+.bookbar{padding-bottom:calc(56px + env(safe-area-inset-bottom,0px))}
 @media (max-width:700px){
   .callbar{display:none;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--surface);border-top:1px solid var(--line);padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
-  body{padding-bottom:124px}
-  .bookbar{padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}
+  body{padding-bottom:172px}
+  .bookbar{padding:10px 12px calc(56px + env(safe-area-inset-bottom,0px))}
   .bookbar p{width:100%;justify-content:center}
   .bookbar strong{font-size:16px}
   .bookbar .sub{display:none}
