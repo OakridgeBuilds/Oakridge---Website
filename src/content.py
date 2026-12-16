@@ -261,10 +261,6 @@ def town_page(t):
       </div>
     </div>
   </section>
-  <section style="padding-top:0"><div class="wrap">
-    <h2 class="h2">Recent {t["name"]} projects</h2>
-    <p class="note" style="margin-top:8px">[ Add 3 to 6 project photos from {t["name"]} jobs, each with a one-line caption naming the community. ] <span class="flag">CONFIRM</span></p>
-  </div></section>
 '''
     return dict(path=t["path"], title=t["title"], desc=t["desc"], body=body,
                 crumbs=[("/", "Home"), ("/service-areas/", "Service Areas"), (t["path"], t["name"])])
