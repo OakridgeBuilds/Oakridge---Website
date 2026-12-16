@@ -53,7 +53,8 @@ def index_page():
 '''
     return dict(path="/projects/", title="Projects in Caledon and the GTA | Oakridge Builds",
                 desc="Before and after photos of interlock, decks, septic, excavation and custom build projects by Oakridge Builds in Caledon and nearby towns.",
-                body=body, crumbs=[("/", "Home"), ("/projects/", "Projects")])
+                body=body, crumbs=[("/", "Home"), ("/projects/", "Projects")],
+                noindex=not __import__("content").SHOW_PROJECTS)
 
 
 def project_page(p):

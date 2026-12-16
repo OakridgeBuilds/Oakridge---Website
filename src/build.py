@@ -34,6 +34,8 @@ LOGO = ('<svg class="{cls}" viewBox="36 22 188 88" role="img" aria-label="Oakrid
 NAV = [("/landscaping/", "Landscaping"), ("/site-services/", "Site Services"),
        ("/luxury-builds/", "Luxury Builds"), ("/projects/", "Projects"),
        ("/service-areas/", "Service Areas"), ("/about/", "About")]
+if not C.SHOW_PROJECTS:
+    NAV = [n for n in NAV if n[0] != "/projects/"]
 
 
 def business_schema():
@@ -193,7 +195,7 @@ def layout(page, body):
     <div>{LOGO.format(cls="flogo", ink="#F3EFE6")}<p>HCRA licensed builder. Landscaping, site services and custom builds in Caledon and across the GTA.</p></div>
     <div><h3>Services</h3><ul>{svc_links}</ul></div>
     <div><h3>Service areas</h3><ul>{area_links}</ul></div>
-    <div><h3>Company</h3><ul><li><a href="/projects/">Projects</a></li><li><a href="/about/">About us</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Free quote</a></li></ul></div>
+    <div><h3>Company</h3><ul>{'<li><a href="/projects/">Projects</a></li>' if C.SHOW_PROJECTS else ''}<li><a href="/about/">About us</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Free quote</a></li></ul></div>
     <div><h3>Contact</h3><ul><li><a href="tel:+16478922722">647.892.2722</a></li><li><a href="tel:+16478787774">647.878.7774</a></li><li><a href="mailto:info@oakridgebuilds.ca">info@oakridgebuilds.ca</a></li><li><a href="https://instagram.com/oakridgebuilds/">Instagram</a> · <a href="https://www.tiktok.com/@oakridgebuilds">TikTok</a></li></ul></div>
     <p class="legal">© {date.today().year} Oakridge Builds. HCRA licence #B64570. All rights reserved. · <a href="/privacy/">Privacy policy</a></p>
   </div>

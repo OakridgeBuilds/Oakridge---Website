@@ -4,7 +4,8 @@ Edit text here, then run `python3 src/build.py`.
 """
 
 SITE_URL = "https://www.oakridgebuilds.ca"
-SHOW_DRAFT_BANNER = True  # set to False before launch
+SHOW_DRAFT_BANNER = False  # launched 2026-12-16
+SHOW_PROJECTS = False  # turn on once at least one project write-up is real (projects.py draft=False)
 
 BUSINESS_DESCRIPTION = ("HCRA licensed builder in Caledon, Ontario offering landscaping (interlocking, decks, pergolas), "
                         "site services (excavation, septic systems, water and sewer lines) and custom luxury builds.")
