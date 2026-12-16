@@ -1,3 +1,4 @@
+# Quote form: Netlify Forms (form detection enabled 2026-12-16). Submissions in Netlify > Forms > quote.
 [build]
   publish = "."
 
