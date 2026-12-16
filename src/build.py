@@ -149,7 +149,7 @@ def layout(page, body):
     area_links = "".join('<li><a href="%s">%s</a></li>' % (p, n) for p, n in C.FOOTER_AREAS)
     canonical = SITE + path
     robots = '<meta name="robots" content="noindex">\n' if page.get("noindex") else ""
-    og_img = SITE + "/img/mini-excavator.jpg"
+    og_img = SITE + "/img/work/kleinburg-covered-patio-pool-night.jpg"
     html = f'''<!doctype html>
 <html lang="en-CA">
 <head>
