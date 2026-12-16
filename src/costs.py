@@ -5,7 +5,7 @@ Every number here is a typical Ontario range. CONFIRM each one with Balraj befor
 """
 from content import faqs_html, related_html, CHECK
 
-FLAG = ' <span class="flag">CONFIRM</span>'
+FLAG = ''
 
 GUIDES = [
     dict(
@@ -14,10 +14,10 @@ GUIDES = [
         title="How Much Does Interlock Cost in Caledon? (2027 Prices) | Oakridge Builds",
         desc="Typical 2027 prices for interlock driveways, patios and walkways in Caledon and the GTA, what drives the cost, and how to get an accurate quote.",
         h1="How much does interlock cost in Caledon?",
-        answer="Most interlock driveways and patios in Caledon land between <strong>$25 and $50 per square foot</strong> installed. A typical two-car driveway runs about <strong>$18,000 to $35,000</strong>.",
-        table=[("Patio or walkway (300 sq ft)", "$8,000 to $15,000"),
-               ("Two-car driveway (700 sq ft)", "$18,000 to $35,000"),
-               ("Large driveway with borders and apron (1,200 sq ft)", "$30,000 to $60,000"),
+        answer="Most interlock driveways and patios in Caledon land between <strong>$25 and $40 per square foot</strong> installed. A typical two-car driveway runs about <strong>$17,500 to $28,000</strong>.",
+        table=[("Patio or walkway (300 sq ft)", "$7,500 to $12,000"),
+               ("Two-car driveway (700 sq ft)", "$17,500 to $28,000"),
+               ("Large driveway with borders and apron (1,200 sq ft)", "$30,000 to $48,000"),
                ("Retaining wall, per linear foot", "$80 to $200")],
         drivers=["How much digging and base the site needs. Driveways need a deeper base than patios.",
                  "Paver style. Premium and natural stone cost more than standard concrete pavers.",

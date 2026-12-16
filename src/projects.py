@@ -47,7 +47,7 @@ def index_page():
         <button type="button" aria-pressed="false" data-filter="lux">Luxury Builds</button>
       </div>
       <div class="gallery" id="gallery">{"".join(card(p) for p in PROJECTS)}</div>
-      <p class="note" style="margin-top:16px">Tap a project to see the full story. Each one gets your before and after photos, the town and a short write-up. <span class="flag">CONFIRM</span></p>
+      <p class="note" style="margin-top:16px">Tap a project to see the full story. Each one gets your before and after photos, the town and a short write-up.</p>
     </div>
   </section>
 '''

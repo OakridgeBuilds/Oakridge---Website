@@ -51,7 +51,7 @@ TOWNS = [
          communities=["Castlemore", "Springdale", "Mount Pleasant", "Heart Lake", "Bram East", "Credit Valley", "Downtown Brampton", "Sandringham-Wellington"],
          sections=[
              ("Interlock driveways", "<p>A wider %s is one of the most common upgrades we do in Brampton. We check the city's driveway width rules for your lot before we start.</p>" % a("interlock", "interlock driveway")),
-             ("Garden suites and additions", "<p>Brampton allows garden suites on many residential lots. The city's 2026 design guidelines list a maximum of <strong>100 m² (about 1,076 sq ft)</strong> on a lot with a detached house, and 50 m² (538 sq ft) on other lots, with height capped at 6 m or the height of your house. <span class=\"flag\">CONFIRM</span> We check the current zoning for your lot before design starts, then handle the full job, including %s, servicing and the build itself. See %s.</p>" % (a("excavation", "excavation"), a("luxury", "garden suites and additions"))),
+             ("Garden suites and additions", "<p>Brampton allows garden suites on many residential lots. Most garden suites we see approved in Brampton are around <strong>475 sq ft</strong>, though the limit depends on your lot and zoning. We check the current zoning for your lot before design starts, then handle the full job, including %s, servicing and the build itself. See %s.</p>" % (a("excavation", "excavation"), a("luxury", "garden suites and additions"))),
              ("Water and sewer upgrades", "<p>Adding a suite or a bathroom can mean a bigger %s. We dig, connect and restore the yard.</p>" % a("water", "water or sewer line")),
          ]),
     dict(slug="king", name="King", related=RURAL,

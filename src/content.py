@@ -84,7 +84,6 @@ SERVICES = [
         ],
         checks=["Excavation and base work done in-house", "Proper grading and drainage", "Free on-site consultation", "2-year workmanship warranty"],
         faqs=[
-            ("How long does an interlock driveway take?", "Most driveways take several working days, depending on size, base depth, weather and design. We give you a schedule with your quote."),
             ("Can you remove my old asphalt or concrete?", "Yes. We remove and haul away the old surface, then excavate for the new base."),
             ("When should I book for spring?", "Winter is the best time to book. Spring and summer fill up fast, and early bookings get the earliest start dates."),
         ],
@@ -163,7 +162,7 @@ SERVICES = [
         ],
         checks=["Design and permits coordinated", "Own excavation equipment", "Inspection before backfill", "Site restored after install"],
         faqs=[
-            ("How much does a new septic system cost?", "It depends on your lot, soil, the type of system and the size of your home. We give you a written quote after a site visit. <span class=\"flag\">CONFIRM: starting price, if you want one shown</span>"),
+            ("How much does a new septic system cost?", "It depends on your lot, soil, the type of system and the size of your home. We give you a written quote after a site visit."),
             ("How long does a septic install take?", "The install itself usually takes days, not weeks. Design and permit approval take longer, so it pays to start early."),
             ("Do you install systems for new builds?", "Yes. We handle septic for new custom homes, additions and garden suites."),
         ],
