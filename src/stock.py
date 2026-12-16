@@ -39,7 +39,7 @@ def img(key, alt, cls="ph-img"):
 
 
 def tag(key):
-    return "" if key.startswith("w:") else '<span class="stock-tag">Stock photo</span>'
+    return ""  # live site: no "Stock photo" label (was shown during the draft)
 
 
 
