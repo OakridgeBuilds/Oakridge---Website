@@ -9,10 +9,10 @@ USE_STOCK = True
 # placeholder label -> (file, alt text)
 LABELS = {
     "Your landscaping photo": ("w:kleinburg-covered-patio-pool-night", "Covered patio with cedar ceiling and LED lights over a pool at night, Kleinburg"),
-    "Your custom home photo": ("dusk-home", "Modern custom home at dusk"),
+    "Your custom home photo": ("stone-estate-home", "Stone and brick custom home on a large country lot"),
     "finished backyard": ("w:richmond-hill-pool-landscape-night", "Pool and landscaping lit up at night, Richmond Hill"),
     "excavator on site": ("w:brampton-excavation", "Oakridge excavator digging on a Brampton job"),
-    "finished custom home": ("villa", "Modern custom home"),
+    "finished custom home": ("country-estate-home", "Custom estate home with stone accents on an acre lot"),
     "interlock driveway or patio": ("w:bolton-paver-install", "Oakridge crew laying interlock pavers in Bolton"),
     "deck project": ("w:richmond-hill-composite-deck", "Composite deck built by Oakridge in Richmond Hill"),
     "finished deck": ("w:richmond-hill-composite-deck", "Composite deck built by Oakridge in Richmond Hill"),
@@ -21,7 +21,7 @@ LABELS = {
     "septic tank install": ("w:septic-leaching-bed-aerial", "Drone view of Oakridge digging a septic leaching bed"),
     "septic tank or bed install": ("w:septic-leaching-bed-aerial", "Drone view of Oakridge digging a septic leaching bed"),
     "water or sewer line trench": ("w:water-line-trench", "Excavator digging a trench for a new water line"),
-    "custom home": ("modern-home", "Modern custom home"),
+    "custom home": ("stone-estate-home", "Stone and brick custom home on a large country lot"),
     "home addition": ("w:caledon-east-steel-beam-crew", "Oakridge crew setting a steel beam on a Caledon East addition"),
     "garden suite": ("w:caledon-east-base-prep", "Garden suite with patio base being prepared, Caledon East"),
     "owner or crew on site": ("w:bolton-paver-install-2", "Oakridge crew installing pavers in Bolton"),
