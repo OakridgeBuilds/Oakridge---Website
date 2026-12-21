@@ -2,6 +2,44 @@
 
 MORE_POSTS = [
     dict(
+        slug="composite-vs-wood-deck-ontario", photo="w:richmond-hill-composite-deck", date="2026-12-21",
+        title="Composite vs Wood Deck: Which Handles Ontario Winters Better? | Oakridge Builds",
+        desc="Composite or wood deck in Caledon or Bolton? Compare how each handles snow, ice and freeze-thaw, upkeep, lifespan and cost before you build.",
+        h1="Composite vs wood deck: which handles Ontario winters better?", tag="Landscaping",
+        body="""<p>A deck in Caledon or Bolton has a tough job. It bakes in July, sits under snow from December to March, and goes through dozens of freeze-thaw cycles every year. So when homeowners ask us whether to build in composite or wood, the real question is: which one still looks good after ten Ontario winters? Here's an honest comparison.</p>
+<h2>How winter affects a deck</h2>
+<p>Winter damage mostly comes from water. Moisture soaks into the boards, freezes, expands and thaws again, over and over. On wood, that opens up cracks, lifts grain and loosens fasteners. Snow that sits for weeks keeps the surface wet, and road salt or ice melt tracked onto the deck adds to the wear.</p>
+<h2>Pressure-treated wood</h2>
+<p>Pressure-treated lumber is the most affordable option and the most common in Ontario.</p>
+<ul><li><strong>Winter performance:</strong> it handles the cold, but it absorbs water. Without regular sealing it checks, splits and warps over time.</li>
+<li><strong>Upkeep:</strong> clean and stain or seal every one to two years.</li>
+<li><strong>Lifespan:</strong> often 10 to 15 years for the deck boards with good care.</li>
+<li><strong>Feel:</strong> can splinter as it ages, which matters if kids are barefoot on it in summer.</li></ul>
+<h2>Cedar</h2>
+<p>Cedar is naturally more resistant to rot and insects, and many people love how it looks.</p>
+<ul><li><strong>Winter performance:</strong> better than pressure-treated, but it's a softer wood, so snow shovels and furniture dent it.</li>
+<li><strong>Upkeep:</strong> needs regular staining or sealing to keep its colour. Left alone, it weathers to grey.</li>
+<li><strong>Lifespan:</strong> often 15 to 20 years with good maintenance.</li></ul>
+<h2>Composite and PVC</h2>
+<p>Composite boards are made from wood fibres and plastic with a protective outer shell. PVC boards are fully synthetic.</p>
+<ul><li><strong>Winter performance:</strong> they don't soak up water the way wood does, so freeze-thaw cycles do far less damage. No splitting, no rot.</li>
+<li><strong>Upkeep:</strong> no staining or sealing. A wash in spring is usually all it needs.</li>
+<li><strong>Lifespan:</strong> 25 years or more, and most brands come with long manufacturer warranties.</li>
+<li><strong>Watch-outs:</strong> some boards can be marked by metal shovel blades or certain ice melts, so use a plastic shovel and a product the manufacturer approves.</li></ul>
+<h2>The frame matters just as much</h2>
+<p>Here's something many people miss: even a composite deck sits on a wood frame, usually pressure-treated lumber. That frame is what has to survive winter year after year. We protect joists and beams with joist tape, use the right fasteners and spacing for the boards, and set footings below the frost line, about 4 feet deep in Ontario, so frost doesn't heave the deck. A great surface on a weak frame won't last.</p>
+<h2>What about cost?</h2>
+<p>Composite costs more upfront, often 40 to 70 percent more than pressure-treated for the same deck. But wood needs staining every year or two, and those costs add up. Over 15 to 20 years, the gap narrows a lot. See our <a href="/cost-guides/deck-cost-caledon/">deck cost guide for Caledon</a> for current price ranges.</p>
+<h2>Which should you choose?</h2>
+<ul><li><strong>Choose pressure-treated</strong> if budget comes first and you don't mind regular staining.</li>
+<li><strong>Choose cedar</strong> if you love the look of real wood and are happy to maintain it.</li>
+<li><strong>Choose composite or PVC</strong> if you want the least maintenance and the best winter durability. For most families in Caledon and Bolton, that's what we recommend.</li></ul>
+<p>If your deck is raised or attached to the house, you'll likely need a permit too. Read <a href="/blog/deck-permit-caledon/">do I need a permit for a deck in Caledon?</a></p>
+<h2>Build your deck with Oakridge Builds</h2>
+<p>We design and build composite, PVC, cedar and pressure-treated decks across <a href="/service-areas/caledon/">Caledon</a>, <a href="/service-areas/bolton/">Bolton</a> and the surrounding towns. We handle the drawings and permits, and every landscaping project comes with a 2-year workmanship warranty.</p>
+<p>Winter is the best time to design your deck and lock in a spring start. Learn more about our <a href="/landscaping/decks/">deck building service</a>, or <a href="/contact/">get a free quote</a> and we'll reply within one business day.</p>""",
+    ),
+    dict(
         slug="raised-septic-bed-vs-in-ground", photo="w:septic-leaching-bed-aerial", date="2026-12-14",
         title="Raised Septic Bed vs In-Ground: Which Do I Need? (Ontario Guide) | Oakridge Builds",
         desc="Raised bed or in-ground septic? Learn what decides it in Caledon, King and Mono, how costs compare, and what to expect when replacing your septic system.",
