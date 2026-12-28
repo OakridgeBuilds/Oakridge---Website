@@ -47,4 +47,22 @@
       msg.textContent = "Preview only: on the live site this request is emailed to Oakridge Builds. Nothing was sent.";
     }
   });
+  // Google Ads conversions. Labels come from Google Ads > Goals > Conversions > Tag setup.
+  // A conversion only fires when its label is filled in.
+  var ADS = { id: "AW-18605325472", formLabel: "", phoneLabel: "" };
+  function adsConversion(label) {
+    if (!label || typeof window.gtag !== "function") return;
+    window.gtag("event", "conversion", { send_to: ADS.id + "/" + label });
+  }
+  // Quote form sent: Netlify redirects to /thanks/. Count once per visit.
+  if (/^\/thanks\/?$/.test(location.pathname)) {
+    try {
+      if (!sessionStorage.getItem("ob_form_conv")) { sessionStorage.setItem("ob_form_conv", "1"); adsConversion(ADS.formLabel); }
+    } catch (e) { adsConversion(ADS.formLabel); }
+  }
+  // Tap on any phone number link.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+    if (a) adsConversion(ADS.phoneLabel);
+  });
 })();

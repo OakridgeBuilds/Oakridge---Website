@@ -136,6 +136,11 @@ def layout(page, body):
         p, ' aria-current="page"' if path.startswith(p) else "", n) for p, n in NAV)
     head_assets = ('<style>\n%s\n</style>' % CSS) if PREVIEW else '<link rel="stylesheet" href="/assets/site.css">'
     script = ('<script>\n%s\n</script>' % JS) if PREVIEW else '<script src="/assets/site.js" defer></script>'
+    # Google Ads tag (conversion tracking). Live pages only, not previews.
+    gtag = "" if PREVIEW else (
+        '<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18605325472"></script>\n'
+        "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+        "gtag('js',new Date());gtag('config','AW-18605325472');</script>\n")
     banner = ""
     if SHOW_BANNER:
         banner = ('<div class="preview" role="note"><div class="wrap"><strong>Website preview, draft.</strong>'
@@ -170,7 +175,7 @@ def layout(page, body):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&family=Oswald:wght@600&display=swap">
 {head_assets}
-{schema_tags(page)}
+{gtag}{schema_tags(page)}
 </head>
 <body>
 {banner}
