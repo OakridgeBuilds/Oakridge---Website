@@ -2,6 +2,46 @@
 
 MORE_POSTS = [
     dict(
+        slug="how-deep-interlock-base", photo="w:bolton-paver-install-2", date="2026-12-28",
+        title="How Deep Should an Interlock Base Be? (Ontario Guide) | Oakridge Builds",
+        desc="How deep to dig for an interlock patio or driveway in Caledon and Bolton, how much gravel you need, and why clay soil and frost call for more.",
+        h1="How deep should an interlock base be?", tag="Landscaping",
+        body="""<p>For most Ontario homes, plan on about 6 to 8 inches of compacted gravel under a patio or walkway, and 10 to 12 inches under a driveway. Clay soil, poor drainage or heavy vehicles can push a driveway to 16 inches. The hole is deeper than that, because the pavers and the layer they sit on need room too.</p>
+<h2>How deep do you need to dig?</h2>
+<p>Add up three layers: the compacted gravel base, about 1 inch of bedding stone, and the paver itself, which is usually 2 3/8 to 3 1/8 inches thick.</p>
+<ul><li><strong>Patio or walkway:</strong> 6 to 8 inches of base means digging roughly 10 to 12 inches.</li>
+<li><strong>Driveway:</strong> 10 to 12 inches of base means digging roughly 14 to 16 inches.</li>
+<li><strong>Driveway on clay or wet ground:</strong> up to 16 inches of base means digging about 20 inches.</li></ul>
+<p>These are typical ranges, not a spec for your yard. The right number depends on your soil, your drainage and what will be parked on top.</p>
+<h2>Why do you see different numbers online?</h2>
+<p>Many guides quote the minimum for ideal conditions. The <a href="https://www.cmha.org/news-and-insights/proper-concrete-paver-base-and-depth-what-to-know-and-why-it-matters/">Concrete Masonry and Hardscapes Association</a>, for example, starts at 4 inches for patios and 6 inches for driveways. It then says to add more for weak soil, poor drainage and freezing. A driveway with all three problems goes from 6 inches to 15.</p>
+<p>Ontario winters mean freezing always applies here. That's why a minimum you read on a website from a warmer climate can leave you short.</p>
+<h2>Why clay soil needs more base</h2>
+<p>Much of the ground around Caledon and Bolton is clay. Clay holds water, and wet ground expands when it freezes. That lifts the pavers in winter and lets them settle unevenly in spring.</p>
+<p>A deeper base spreads the weight and gives water somewhere to go. On clay, a layer of geotextile fabric between the soil and the gravel also helps, because it stops the stone from sinking into the mud below.</p>
+<h2>Do you have to dig below the frost line?</h2>
+<p>No. Deck footings go about 4 feet down to get below the frost, but interlock doesn't work that way. It's a flexible surface that can move slightly without cracking. The goal is a base that is deep, even and well drained, so any movement is small and uniform.</p>
+<h2>Depth alone isn't enough</h2>
+<p>A deep base can still fail if it's built badly. These details matter just as much:</p>
+<ul><li><strong>Compaction in layers.</strong> Gravel should go down 3 to 4 inches at a time, with each layer compacted before the next. Dumping it all in at once leaves the bottom loose.</li>
+<li><strong>Thin bedding.</strong> The bedding layer should be about 1 inch. It's there to seat the pavers, not to fix a wavy base.</li>
+<li><strong>Slope.</strong> The surface should fall 1 to 2 percent away from the house, or about 1/8 to 1/4 inch per foot.</li>
+<li><strong>Base past the edge.</strong> The gravel should extend beyond the pavers so the edges don't sag.</li>
+<li><strong>Edge restraint.</strong> A solid edge keeps the pavers from spreading apart.</li></ul>
+<h2>What a shallow base looks like after a few winters</h2>
+<p>Tire ruts, dips that hold water, lifted corners and wide joints usually point to the base rather than the pavers. Topping up the sand won't fix it. The good news is that interlock can often be lifted, the base rebuilt, and the same pavers put back.</p>
+<h2>Questions to ask before you sign a quote</h2>
+<ul><li>How many inches of compacted base are included, and is that number in writing?</li>
+<li>How deep will you dig, and is hauling away the soil included?</li>
+<li>Will you compact in layers?</li>
+<li>What will you do if the soil is clay or wet?</li>
+<li>What does the warranty say about settling?</li></ul>
+<p>If one quote is much lower than the others, compare the base depth first. Interlock in Caledon typically runs $25 to $40 per square foot installed. Our <a href="/cost-guides/interlock-cost-caledon/">interlock cost guide</a> shows what moves that price.</p>
+<h2>Get the base right the first time</h2>
+<p>Our crew does its own digging and grading, so the people laying your pavers know what's underneath them. We build <a href="/landscaping/interlocking/">interlock driveways, patios and walkways</a> in <a href="/service-areas/bolton/">Bolton</a>, <a href="/service-areas/caledon/">Caledon</a> and nearby towns, with a 2-year workmanship warranty.</p>
+<p>Planning a spring project? <a href="/contact/">Get a free quote</a> and we'll reply within one business day.</p>""",
+    ),
+    dict(
         slug="composite-vs-wood-deck-ontario", photo="w:richmond-hill-composite-deck", date="2026-12-21",
         title="Composite vs Wood Deck: Which Handles Ontario Winters Better? | Oakridge Builds",
         desc="Composite or wood deck in Caledon or Bolton? Compare how each handles snow, ice and freeze-thaw, upkeep, lifespan and cost before you build.",
