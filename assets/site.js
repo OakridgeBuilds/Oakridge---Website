@@ -47,4 +47,18 @@
       msg.textContent = "Preview only: on the live site this request is emailed to Oakridge Builds. Nothing was sent.";
     }
   });
+
+  // Google Analytics events (only when the Analytics tag is on the page).
+  function track(name, params) { if (typeof window.gtag === "function") window.gtag("event", name, params || {}); }
+  // Quote form sent: Netlify redirects to /thanks/. Count once per visit.
+  if (/^\/thanks\/?$/.test(location.pathname)) {
+    var counted = false;
+    try { counted = !!sessionStorage.getItem("ob_ga_lead"); sessionStorage.setItem("ob_ga_lead", "1"); } catch (e) {}
+    if (!counted) track("generate_lead", { method: "quote_form" });
+  }
+  // Tap on any phone number link.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+    if (a) track("phone_tap", { phone_number: a.getAttribute("href").slice(4) });
+  });
 })();

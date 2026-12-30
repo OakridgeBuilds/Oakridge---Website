@@ -4,6 +4,8 @@ Edit text here, then run `python3 src/build.py`.
 """
 
 SITE_URL = "https://www.oakridgebuilds.ca"
+# Google Analytics measurement ID ("G-..."). Empty = no analytics on the site.
+GA_ID = ""
 SHOW_DRAFT_BANNER = False  # launched 2026-12-16
 SHOW_PROJECTS = False  # turn on once at least one project write-up is real (projects.py draft=False)
 
